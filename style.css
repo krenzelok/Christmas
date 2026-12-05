@@ -1,0 +1,19 @@
+body {
+  background-image: url("background.png");
+}
+
+.centre {
+  # margin-top: 25%;
+  # margin-left: 40%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: red;
+  width: 200px;
+  height: 100px
+ }
+
+.centre:hover {
+  background-color: yellow;
+ }
