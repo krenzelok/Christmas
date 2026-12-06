@@ -1,6 +1,21 @@
 body {
-  background-image: url("background.png");
+  background-image: url("wallpaper.png");
 }
+
+p {
+  font-family: 'Monaco', Monaco, monospace;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.textcentre {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+}
+
 
 .centre {
   # margin-top: 25%;
@@ -9,11 +24,24 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background-color: red;
+  background-color: #d9d9d9;
+  opacity: 0.9;
   width: 200px;
-  height: 100px
- }
+  height: 70px;
+  border-style: solid;
+  border-color: white;
+  border-width: 3px;
+  border-radius: 8px;
+}
 
-.centre:hover {
-  background-color: yellow;
- }
+.centre:active {
+  animation-name: myAnimation;
+  animation-duration: 4s;
+}
+
+@keyframes myAnimation {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
