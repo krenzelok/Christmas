@@ -34,7 +34,7 @@ p {
   border-radius: 8px;
 }
 
-.centre:active {
+.centre.clicked {
   animation-name: myAnimation;
   animation-duration: 4s;
 }
