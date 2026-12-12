@@ -1,3 +1,10 @@
+/* Font from prani.doc, embedded so the letters look the same on any device */
+@font-face {
+  font-family: "Spleen 32x64";
+  src: url("fonts/spleen-32x64.otf") format("opentype");
+  font-display: swap;
+}
+
 body {
   background-image: url("wallpaper.png");
 }
@@ -121,5 +128,47 @@ p {
   border: 3px solid white;
   border-radius: 8px;
   background: #fffdf5;
+}
+
+/* Letters imported from prani.doc: Spleen 32x64, 16pt, left-aligned, black.
+   Paragraphs in the document are separated by one blank line. */
+.kubatext,
+.klarkatext {
+  align-self: stretch;
+  justify-self: stretch;
+  overflow-y: auto;
+  color: #000;
+  font-family: "Spleen 32x64", Monaco, monospace;
+  font-size: 16pt;
+  line-height: 1.07;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.kubatext p,
+.klarkatext p {
+  margin: 0 0 1.07em;
+  margin-bottom: 1lh;
+  font-family: "Spleen 32x64", Monaco, monospace;
+}
+
+.kubatext p:last-child,
+.klarkatext p:last-child {
+  margin-bottom: 0;
+}
+
+/* Same look as in the document, just tappable */
+.kubatext a,
+.klarkatext a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Small screens: scale the letter down a bit so it fits the paper without scrolling */
+@media (max-width: 560px) {
+  .kubatext,
+  .klarkatext {
+    font-size: 12pt;
+  }
 }
 
