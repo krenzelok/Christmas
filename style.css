@@ -132,10 +132,18 @@ p {
 
 /* Letters imported from prani.doc: Spleen 32x64, 16pt, left-aligned, black.
    Paragraphs in the document are separated by one blank line. */
+/* The paper faces normally center their content (.flip-face above);
+   the letters must start at the top-left like in the document, so undo that here. */
+.flip-front,
+.flip-back {
+  display: block;
+  text-align: left;
+}
+
 .kubatext,
 .klarkatext {
-  align-self: stretch;
-  justify-self: stretch;
+  width: 100%;
+  height: 100%;
   overflow-y: auto;
   color: #000;
   font-family: "Spleen 32x64", Monaco, monospace;
@@ -150,6 +158,7 @@ p {
   margin: 0 0 1.07em;
   margin-bottom: 1lh;
   font-family: "Spleen 32x64", Monaco, monospace;
+  text-align: left;
 }
 
 .kubatext p:last-child,
