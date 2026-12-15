@@ -120,11 +120,24 @@ p {
 
 .credits {
   display: none;
-  margin-top: 24px;
   text-align: center;
 }
 
+/* 15px between the credit lines */
+.credits p {
+  margin: 0 0 15px;
+  text-align: center;
+}
+
+.credits p:last-child {
+  margin-bottom: 0;
+}
+
 .centre.open .paper.credits-mode {
+  /* Center the credits in the middle of the paper */
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: 3px solid white;
   border-radius: 8px;
   background: #fffdf5;
