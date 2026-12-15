@@ -19,14 +19,16 @@ container.addEventListener("click", () => {
   }, 14000);
 
   // Flip back, hide the card, and show credits.
+  // Klárka's letter in Darky klara(1).docx is much longer than Kuba's,
+  // so she gets 25 seconds (until 39s) instead of 13.
   setTimeout(() => {
     flipCard.classList.remove("flipped");
-  }, 27000);
+  }, 39000);
 
   setTimeout(() => {
     flipCard.classList.remove("show");
     paper.classList.add("credits-mode");
     credits.style.display = "block";
-  }, 28000);
+  }, 40000);
 });
 
